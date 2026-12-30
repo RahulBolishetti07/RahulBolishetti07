@@ -10,6 +10,8 @@ I'm a Computer Science graduate passionate about building software applications,
 - 🔧 Building automation workflows using n8n
 - 🌱 Continuously learning Python, DSA, and AI technologies
 
+---
+
 ## 🛠️ Technical Skills
 
 - **Programming Languages:** Python, C++, SQL, JavaScript
@@ -19,37 +21,48 @@ I'm a Computer Science graduate passionate about building software applications,
 - **APIs and Tools:** REST APIs, Git, GitHub
 - **Databases:** MySQL, SQLite
 
+---
+
 ## 🚀 Featured Projects
 
 ### 1. AI-Powered Study Assistant
-Python | Gradio | Google Gemini API
+**Technologies:** Python | Gradio | Google Gemini API
 
-An interactive AI learning assistant with Friendly and Academic personalities.
+An interactive AI-powered learning assistant that explains concepts using two different personalities: Friendly and Academic.
 
-### 2. AI-Powered Learning Path Generator
-n8n | Gemini AI | Google Docs API | Google Calendar API
+### 2. RAG-Based Document Chatbot
+**Technologies:** Python | LangChain | Hugging Face | ChromaDB | Google Gemini
 
-An AI agent that generates personalized learning plans and automates scheduling.
+A Retrieval-Augmented Generation chatbot that retrieves relevant information from PDF documents and generates context-aware answers using Google Gemini.
 
-### 3. AI Podcast Generator
-AI Automation | n8n | Lovable
+### 3. AI-Powered Learning Path Generator
+**Technologies:** n8n | Google Gemini AI | SerpAPI | Google Docs API | Google Calendar API
 
-An AI-powered podcast generation project.
+An AI agent that researches learning resources, generates personalized learning plans, and automatically schedules learning sessions.
 
-### 4. SmartPest – AI-Powered Pest Detection
-Python | EfficientNet | Django REST API | Flutter | Firebase
+### 4. AI Podcast Generator
+**Technologies:** AI Automation | n8n | Lovable
 
-An AI-based application designed to help farmers identify pests and receive recommendations.
+An AI-powered podcast generation project that explores automated content creation workflows.
+
+### 5. SmartPest – AI-Powered Pest Detection
+**Technologies:** Python | EfficientNet | Django REST API | Flutter | Firebase
+
+An AI-based application designed to help farmers identify pests and receive relevant pesticide recommendations.
+
+---
 
 ## 📜 Certifications
 
 - Programming Foundations with Python
 - Introduction to Databases
 
+---
+
 ## 🤝 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/rahul-bolishetti-a085ab363
-- GitHub: https://github.com/RahulBolishetti07
+- **LinkedIn:** [Rahul Bolishetti](https://www.linkedin.com/in/rahul-bolishetti-a085ab363/)
+- **GitHub:** [RahulBolishetti07](https://github.com/RahulBolishetti07)
 
 ---
 
